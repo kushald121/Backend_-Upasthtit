@@ -24,6 +24,13 @@ app.use("/api/teacher", teacherRoutes);  // inside teacherRoutes, DO NOT start p
 app.use("/api/student", studentRoutes);  // inside studentRoutes, DO NOT start paths with /student
 
 const PORT = process.env.PORT || 3000;
+
+
+app.get("/", (req,res) => {
+     res.send("Server is running ✅");
+} )
+
+
 app.listen(PORT, () => {
   console.log(`🚀 Server running on port ${PORT}`);
 });
